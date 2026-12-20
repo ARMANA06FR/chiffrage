@@ -1,0 +1,21 @@
+{
+  "name": "EDL 06 IMMO – Assistant Chiffrage Locatif",
+  "short_name": "EDL 06 IMMO",
+  "description": "Assistant expert en chiffrage des dégradations locatives – ARMANA Frédéric",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0f172a",
+  "theme_color": "#1e3a8a",
+  "lang": "fr",
+  "icons": [
+    {
+      "src": "public/logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["business", "productivity"]
+}

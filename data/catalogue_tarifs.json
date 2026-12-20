@@ -1,0 +1,1970 @@
+[
+  {
+    "categorie": "Nettoyage",
+    "designation": "Nettoyage split climatisation - unité intérieure (filtres, façade, grilles)",
+    "unite": "u",
+    "prixTTC": 40.1,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Nettoyage",
+    "designation": "Nettoyage split climatisation - groupe extérieur (ailettes, carter)",
+    "unite": "u",
+    "prixTTC": 45.12,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Nettoyage",
+    "designation": "Nettoyage des filtres de climatisation / split (les filtres)",
+    "unite": "u",
+    "prixTTC": 7.02,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Nettoyage",
+    "designation": "Nettoyage plafonnier / luminaire (globe, vasque, dépoussiérage)",
+    "unite": "u",
+    "prixTTC": 8.92,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Nettoyage",
+    "designation": "Nettoyage suspension / lustre",
+    "unite": "u",
+    "prixTTC": 14.54,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Nettoyage",
+    "designation": "Nettoyage applique murale / spot",
+    "unite": "u",
+    "prixTTC": 5.62,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Nettoyage",
+    "designation": "Nettoyage radiateur / convecteur (dépoussiérage, dégraissage)",
+    "unite": "u",
+    "prixTTC": 11.73,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Nettoyage",
+    "designation": "Nettoyage sèche-serviette",
+    "unite": "u",
+    "prixTTC": 8.92,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Nettoyage",
+    "designation": "Nettoyage hotte aspirante (extérieur + dégraissage filtres)",
+    "unite": "u",
+    "prixTTC": 31.08,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Nettoyage",
+    "designation": "Dégraissage filtre de hotte (filtre seul)",
+    "unite": "u",
+    "prixTTC": 15.04,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Nettoyage",
+    "designation": "Nettoyage four (intérieur, grille, dégraissage)",
+    "unite": "u",
+    "prixTTC": 33.08,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Nettoyage",
+    "designation": "Nettoyage plaques de cuisson (vitrocéramique, induction ou gaz)",
+    "unite": "u",
+    "prixTTC": 16.04,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Nettoyage",
+    "designation": "Nettoyage réfrigérateur / congélateur (dégivrage, intérieur)",
+    "unite": "u",
+    "prixTTC": 30.08,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": true
+  },
+  {
+    "categorie": "Nettoyage",
+    "designation": "Nettoyage lave-vaisselle (filtre, joints, bras)",
+    "unite": "u",
+    "prixTTC": 16.04,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Nettoyage",
+    "designation": "Nettoyage lave-linge (joint, bac à produits, filtre)",
+    "unite": "u",
+    "prixTTC": 16.04,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Nettoyage",
+    "designation": "Nettoyage micro-ondes",
+    "unite": "u",
+    "prixTTC": 8.02,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": true
+  },
+  {
+    "categorie": "Nettoyage",
+    "designation": "Nettoyage meubles de cuisine (intérieur et extérieur, dégraissage)",
+    "unite": "u",
+    "prixTTC": 45.12,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Nettoyage",
+    "designation": "Nettoyage crédence et plan de travail (dégraissage)",
+    "unite": "u",
+    "prixTTC": 15.04,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Nettoyage",
+    "designation": "Nettoyage évier et robinetterie (détartrage)",
+    "unite": "u",
+    "prixTTC": 16.04,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Nettoyage",
+    "designation": "Détartrage douche / pare-douche (parois, joints, receveur)",
+    "unite": "u",
+    "prixTTC": 32.08,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Nettoyage",
+    "designation": "Détartrage baignoire",
+    "unite": "u",
+    "prixTTC": 25.06,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Nettoyage",
+    "designation": "Détartrage lavabo / vasque et robinetterie",
+    "unite": "u",
+    "prixTTC": 17.04,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Nettoyage",
+    "designation": "Détartrage WC (cuvette, réservoir, abattant)",
+    "unite": "u",
+    "prixTTC": 17.04,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Nettoyage",
+    "designation": "Nettoyage / traitement joints silicone noircis ou moisis",
+    "unite": "u",
+    "prixTTC": 24.06,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Nettoyage",
+    "designation": "Nettoyage faïence murale (au m²)",
+    "unite": "m²",
+    "prixTTC": 6.12,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Nettoyage",
+    "designation": "Nettoyage miroir",
+    "unite": "u",
+    "prixTTC": 3.31,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Nettoyage",
+    "designation": "Nettoyage bouche d'aération / VMC (dépoussiérage)",
+    "unite": "u",
+    "prixTTC": 7.02,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Nettoyage",
+    "designation": "Nettoyage grille d'extraction et conduit visible VMC",
+    "unite": "u",
+    "prixTTC": 14.04,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Nettoyage",
+    "designation": "Nettoyage interrupteurs et prises (dégraissage, par pièce)",
+    "unite": "u",
+    "prixTTC": 7.02,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Nettoyage",
+    "designation": "Nettoyage porte et huisserie (dégraissage, par porte)",
+    "unite": "u",
+    "prixTTC": 8.92,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Nettoyage",
+    "designation": "Nettoyage plinthes (par pièce)",
+    "unite": "u",
+    "prixTTC": 7.02,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Nettoyage",
+    "designation": "Nettoyage placard / penderie (intérieur et extérieur, par élément)",
+    "unite": "u",
+    "prixTTC": 14.54,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Nettoyage",
+    "designation": "Nettoyage fenêtre complète (vitres, cadre, rebords, 2 faces)",
+    "unite": "u",
+    "prixTTC": 11.73,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Nettoyage",
+    "designation": "Nettoyage baie vitrée / porte-fenêtre (2 faces)",
+    "unite": "u",
+    "prixTTC": 17.35,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Nettoyage",
+    "designation": "Nettoyage volet roulant / persiennes (lames, par volet)",
+    "unite": "u",
+    "prixTTC": 14.04,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Nettoyage",
+    "designation": "Nettoyage balcon / terrasse <= 10 m² (sol, garde-corps)",
+    "unite": "u",
+    "prixTTC": 30.08,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Nettoyage",
+    "designation": "Nettoyage balcon / terrasse > 10 m² (sol, garde-corps)",
+    "unite": "u",
+    "prixTTC": 59.16,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Nettoyage",
+    "designation": "Nettoyage sol carrelé / sol dur (lavage, au m²)",
+    "unite": "m²",
+    "prixTTC": 2.5,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Nettoyage",
+    "designation": "Décapage sol encrassé / remise en état carrelage (au m²)",
+    "unite": "m²",
+    "prixTTC": 8.02,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Nettoyage",
+    "designation": "Shampouinage moquette / tapis (au m²)",
+    "unite": "m²",
+    "prixTTC": 4.71,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Nettoyage",
+    "designation": "Nettoyage canapé / matelas (injection-extraction)",
+    "unite": "u",
+    "prixTTC": 33.08,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Nettoyage",
+    "designation": "Nettoyage cave / garage <= 15 m² (balayage, dépoussiérage)",
+    "unite": "u",
+    "prixTTC": 42.12,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Nettoyage",
+    "designation": "Nettoyage cave / garage > 15 m²",
+    "unite": "u",
+    "prixTTC": 84.24,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Nettoyage",
+    "designation": "Nettoyage terrasse / allée au nettoyeur haute pression (au m²)",
+    "unite": "m²",
+    "prixTTC": 3.31,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Nettoyage",
+    "designation": "Dépoussiérage murs et plafonds / toiles d'araignées (par pièce)",
+    "unite": "u",
+    "prixTTC": 14.04,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Nettoyage",
+    "designation": "Lessivage plafond (par pièce)",
+    "unite": "u",
+    "prixTTC": 56.16,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Nettoyage",
+    "designation": "Traitement des odeurs (tabac, animaux, cuisine) - désodorisation par pièce",
+    "unite": "u",
+    "prixTTC": 68.16,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Nettoyage",
+    "designation": "Nettoyage intensif logement très encrassé - supplément (par heure)",
+    "unite": "u",
+    "prixTTC": 28.08,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Nettoyage",
+    "designation": "Évacuation de poubelles / sacs de déchets laissés dans le logement",
+    "unite": "u",
+    "prixTTC": 16.04,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Plomberie",
+    "designation": "Refaire joint silicone sanitaire - baignoire, douche, lavabo (au ml)",
+    "unite": "ml",
+    "prixTTC": 14.57,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Plomberie",
+    "designation": "Refaire joint silicone évier / plan de travail (forfait)",
+    "unite": "u",
+    "prixTTC": 23.78,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Plomberie",
+    "designation": "Remplacement flexible de raccordement (lavabo, évier, WC)",
+    "unite": "u",
+    "prixTTC": 24.42,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Plomberie",
+    "designation": "Remplacement flexible de douche seul (1,50 m)",
+    "unite": "u",
+    "prixTTC": 18.71,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Plomberie",
+    "designation": "Remplacement pommeau / douchette de douche",
+    "unite": "u",
+    "prixTTC": 22.89,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Plomberie",
+    "designation": "Remplacement mécanisme de chasse d'eau WC (flotteur + cloche)",
+    "unite": "u",
+    "prixTTC": 50.67,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Plomberie",
+    "designation": "Remplacement joint de pipe / joint de cuvette WC",
+    "unite": "u",
+    "prixTTC": 42.67,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Plomberie",
+    "designation": "Remplacement réservoir de chasse WC complet (chasse dorsale)",
+    "unite": "u",
+    "prixTTC": 124.45,
+    "vetuste": "V=20 ans · franchise 5 ans · abattement 5 %/an · résiduel 25 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Plomberie",
+    "designation": "Remplacement cartouche de mitigeur",
+    "unite": "u",
+    "prixTTC": 50.67,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Plomberie",
+    "designation": "Remplacement mitigeur évier avec douchette extractible",
+    "unite": "u",
+    "prixTTC": 103.56,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Plomberie",
+    "designation": "Remplacement mousseur / aérateur de robinet",
+    "unite": "u",
+    "prixTTC": 7.36,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Plomberie",
+    "designation": "Remplacement joint de robinet / de raccord (fuite)",
+    "unite": "u",
+    "prixTTC": 19.42,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Plomberie",
+    "designation": "Remplacement bonde de lavabo (clic-clac)",
+    "unite": "u",
+    "prixTTC": 27.42,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Plomberie",
+    "designation": "Remplacement grille de siphon de sol / caniveau de douche",
+    "unite": "u",
+    "prixTTC": 36.78,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Plomberie",
+    "designation": "Remplacement robinet d'arrêt machine à laver / lave-vaisselle",
+    "unite": "u",
+    "prixTTC": 29.78,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Plomberie",
+    "designation": "Remplacement évacuation machine à laver (siphon + tuyau)",
+    "unite": "u",
+    "prixTTC": 36.14,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Plomberie",
+    "designation": "Remplacement tuyauterie visible cuivre / PER (au ml)",
+    "unite": "ml",
+    "prixTTC": 27.78,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Plomberie",
+    "designation": "Débouchage canalisation au furet manuel (évier, lavabo, douche, WC)",
+    "unite": "u",
+    "prixTTC": 65.34,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Plomberie",
+    "designation": "Débouchage canalisation au furet électrique / haute pression",
+    "unite": "u",
+    "prixTTC": 160.68,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Plomberie",
+    "designation": "Remplacement colonne de douche complète (barre, pommeau, mitigeur thermostatique)",
+    "unite": "u",
+    "prixTTC": 237.12,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Plomberie",
+    "designation": "Remplacement paroi de douche fixe en verre",
+    "unite": "u",
+    "prixTTC": 257.12,
+    "vetuste": "V=20 ans · franchise 5 ans · abattement 5 %/an · résiduel 25 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Plomberie",
+    "designation": "Remplacement porte de douche coulissante",
+    "unite": "u",
+    "prixTTC": 307.12,
+    "vetuste": "V=20 ans · franchise 5 ans · abattement 5 %/an · résiduel 25 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Plomberie",
+    "designation": "Remplacement joint de pare-douche / de paroi (le jeu)",
+    "unite": "u",
+    "prixTTC": 33.78,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Plomberie",
+    "designation": "Remplacement porte-serviette / barre de salle de bain",
+    "unite": "u",
+    "prixTTC": 32.42,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Plomberie",
+    "designation": "Remplacement dérouleur papier WC / porte-brosse WC",
+    "unite": "u",
+    "prixTTC": 18.89,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Plomberie",
+    "designation": "Remplacement porte-savon / porte-verre / patère de salle de bain",
+    "unite": "u",
+    "prixTTC": 20.89,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Plomberie",
+    "designation": "Remplacement meuble vasque salle de bain 60 cm (hors vasque)",
+    "unite": "u",
+    "prixTTC": 267.12,
+    "vetuste": "V=20 ans · franchise 5 ans · abattement 5 %/an · résiduel 25 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Plomberie",
+    "designation": "Remplacement trappe de visite / tablier de baignoire",
+    "unite": "u",
+    "prixTTC": 39.78,
+    "vetuste": "V=20 ans · franchise 5 ans · abattement 5 %/an · résiduel 25 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Plomberie",
+    "designation": "Remplacement groupe de sécurité de chauffe-eau",
+    "unite": "u",
+    "prixTTC": 78.56,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Plomberie",
+    "designation": "Remplacement résistance de chauffe-eau électrique",
+    "unite": "u",
+    "prixTTC": 132.12,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": true
+  },
+  {
+    "categorie": "Plomberie",
+    "designation": "Remplacement thermostat de chauffe-eau électrique",
+    "unite": "u",
+    "prixTTC": 73.56,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Plomberie",
+    "designation": "Vidange et détartrage de chauffe-eau",
+    "unite": "u",
+    "prixTTC": 75.34,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Plomberie",
+    "designation": "Réparation / reprise d'émail de baignoire ou lavabo (retouche)",
+    "unite": "u",
+    "prixTTC": 85.34,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Electricité",
+    "designation": "Remplacement plafonnier / luminaire de plafond (fourniture + pose)",
+    "unite": "u",
+    "prixTTC": 46.78,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Electricité",
+    "designation": "Pose ou dépose d'un luminaire fourni (sans fourniture)",
+    "unite": "u",
+    "prixTTC": 17.42,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Electricité",
+    "designation": "Remplacement applique murale (fourniture + pose)",
+    "unite": "u",
+    "prixTTC": 41.78,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Electricité",
+    "designation": "Remplacement spot encastrable LED (par spot)",
+    "unite": "u",
+    "prixTTC": 29.42,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Electricité",
+    "designation": "Remplacement suspension / lustre (fourniture + pose)",
+    "unite": "u",
+    "prixTTC": 72.67,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Electricité",
+    "designation": "Remplacement globe / vasque / diffuseur de luminaire",
+    "unite": "u",
+    "prixTTC": 20.71,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Electricité",
+    "designation": "Remplacement tube néon / tube LED (le tube)",
+    "unite": "u",
+    "prixTTC": 20.71,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Electricité",
+    "designation": "Remplacement transformateur / driver de spots",
+    "unite": "u",
+    "prixTTC": 41.78,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Electricité",
+    "designation": "Remplacement interrupteur simple, double ou va-et-vient (mécanisme + plaque)",
+    "unite": "u",
+    "prixTTC": 23.42,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Electricité",
+    "designation": "Remplacement prise de courant 2P+T (mécanisme + plaque)",
+    "unite": "u",
+    "prixTTC": 23.42,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Electricité",
+    "designation": "Remplacement plaque de finition seule (interrupteur / prise)",
+    "unite": "u",
+    "prixTTC": 7.36,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Electricité",
+    "designation": "Remplacement prise spécialisée 20 A / 32 A (cuisson, four)",
+    "unite": "u",
+    "prixTTC": 58.56,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Electricité",
+    "designation": "Remplacement variateur de lumière",
+    "unite": "u",
+    "prixTTC": 46.78,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Electricité",
+    "designation": "Remplacement détecteur de présence / minuterie",
+    "unite": "u",
+    "prixTTC": 62.67,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Electricité",
+    "designation": "Remplacement prise extérieure étanche IP44",
+    "unite": "u",
+    "prixTTC": 52.67,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Electricité",
+    "designation": "Mise en sécurité de fils électriques dénudés (domino + capuchon)",
+    "unite": "u",
+    "prixTTC": 24.78,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Electricité",
+    "designation": "Remplacement disjoncteur divisionnaire (16 / 20 / 32 A)",
+    "unite": "u",
+    "prixTTC": 57.67,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Electricité",
+    "designation": "Remplacement interrupteur / disjoncteur différentiel 30 mA",
+    "unite": "u",
+    "prixTTC": 113.56,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Electricité",
+    "designation": "Remplacement plastron / cache de tableau électrique",
+    "unite": "u",
+    "prixTTC": 27.42,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Electricité",
+    "designation": "Remplacement tableau électrique 2 rangées équipé (hors mise en conformité)",
+    "unite": "u",
+    "prixTTC": 798.48,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": true
+  },
+  {
+    "categorie": "Electricité",
+    "designation": "Remplacement platine de rue interphone / visiophone",
+    "unite": "u",
+    "prixTTC": 237.12,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": true
+  },
+  {
+    "categorie": "Electricité",
+    "designation": "Remplacement clavier digicode / lecteur de badge",
+    "unite": "u",
+    "prixTTC": 267.12,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": true
+  },
+  {
+    "categorie": "Electricité",
+    "designation": "Remplacement détecteur de monoxyde de carbone / de gaz",
+    "unite": "u",
+    "prixTTC": 62.42,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Electricité",
+    "designation": "Remplacement horloge / contacteur jour-nuit",
+    "unite": "u",
+    "prixTTC": 88.56,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Chauffage - Clim - VMC",
+    "designation": "Remplacement télécommande de climatisation (split)",
+    "unite": "u",
+    "prixTTC": 48.71,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Chauffage - Clim - VMC",
+    "designation": "Remplacement filtre de split / climatiseur (par filtre)",
+    "unite": "u",
+    "prixTTC": 25.07,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Chauffage - Clim - VMC",
+    "designation": "Remplacement unité intérieure de split mural (hors groupe extérieur)",
+    "unite": "u",
+    "prixTTC": 580.68,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": true
+  },
+  {
+    "categorie": "Chauffage - Clim - VMC",
+    "designation": "Remplacement climatisation split mural monosplit 2,5 kW complet (fourniture + pose)",
+    "unite": "u",
+    "prixTTC": 1761.36,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": true
+  },
+  {
+    "categorie": "Chauffage - Clim - VMC",
+    "designation": "Recherche de fuite et recharge de fluide frigorigène (forfait)",
+    "unite": "u",
+    "prixTTC": 177.12,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": true
+  },
+  {
+    "categorie": "Chauffage - Clim - VMC",
+    "designation": "Remplacement évacuation de condensats de climatisation (tuyau / pompe)",
+    "unite": "u",
+    "prixTTC": 68.56,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Chauffage - Clim - VMC",
+    "designation": "Purge de radiateur (le radiateur)",
+    "unite": "u",
+    "prixTTC": 10.89,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Chauffage - Clim - VMC",
+    "designation": "Remplacement robinet thermostatique de radiateur",
+    "unite": "u",
+    "prixTTC": 62.67,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Chauffage - Clim - VMC",
+    "designation": "Remplacement radiateur à eau acier (hors désembouage)",
+    "unite": "u",
+    "prixTTC": 290.68,
+    "vetuste": "V=20 ans · franchise 5 ans · abattement 5 %/an · résiduel 25 %",
+    "posteLourd": true
+  },
+  {
+    "categorie": "Chauffage - Clim - VMC",
+    "designation": "Remplacement radiateur électrique à inertie 1500 W",
+    "unite": "u",
+    "prixTTC": 293.56,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": true
+  },
+  {
+    "categorie": "Chauffage - Clim - VMC",
+    "designation": "Remplacement sèche-serviette électrique 500 W",
+    "unite": "u",
+    "prixTTC": 265.34,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": true
+  },
+  {
+    "categorie": "Chauffage - Clim - VMC",
+    "designation": "Remplacement sèche-serviette eau chaude",
+    "unite": "u",
+    "prixTTC": 310.68,
+    "vetuste": "V=20 ans · franchise 5 ans · abattement 5 %/an · résiduel 25 %",
+    "posteLourd": true
+  },
+  {
+    "categorie": "Chauffage - Clim - VMC",
+    "designation": "Entretien annuel chaudière gaz / attestation d'entretien (visite obligatoire)",
+    "unite": "u",
+    "prixTTC": 127.12,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Chauffage - Clim - VMC",
+    "designation": "Ramonage conduit de cheminée / poêle (avec certificat)",
+    "unite": "u",
+    "prixTTC": 95.34,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Chauffage - Clim - VMC",
+    "designation": "Remplacement bouche d'extraction VMC (cuisine, SDB, WC)",
+    "unite": "u",
+    "prixTTC": 29.42,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Chauffage - Clim - VMC",
+    "designation": "Remplacement grille d'entrée d'air (fenêtre, coffre de volet)",
+    "unite": "u",
+    "prixTTC": 21.07,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Chauffage - Clim - VMC",
+    "designation": "Remplacement ventilateur extracteur mural (SDB / WC)",
+    "unite": "u",
+    "prixTTC": 110.34,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Chauffage - Clim - VMC",
+    "designation": "Remplacement caisson / moteur de VMC simple flux",
+    "unite": "u",
+    "prixTTC": 380.68,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": true
+  },
+  {
+    "categorie": "Chauffage - Clim - VMC",
+    "designation": "Remplacement hotte aspirante standard (fourniture + pose)",
+    "unite": "u",
+    "prixTTC": 245.34,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": true
+  },
+  {
+    "categorie": "Chauffage - Clim - VMC",
+    "designation": "Remplacement filtre à charbon de hotte",
+    "unite": "u",
+    "prixTTC": 22.36,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Chauffage - Clim - VMC",
+    "designation": "Remplacement filtre métallique de hotte",
+    "unite": "u",
+    "prixTTC": 29.36,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Chauffage - Clim - VMC",
+    "designation": "Remplacement éclairage de hotte (ampoule / LED)",
+    "unite": "u",
+    "prixTTC": 14.36,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Cuisine - Electroménager",
+    "designation": "Remplacement plaque de cuisson vitrocéramique 4 feux",
+    "unite": "u",
+    "prixTTC": 293.56,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": true
+  },
+  {
+    "categorie": "Cuisine - Electroménager",
+    "designation": "Remplacement plaque de cuisson induction 4 zones",
+    "unite": "u",
+    "prixTTC": 393.56,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": true
+  },
+  {
+    "categorie": "Cuisine - Electroménager",
+    "designation": "Remplacement plaque de cuisson gaz 4 feux",
+    "unite": "u",
+    "prixTTC": 285.34,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": true
+  },
+  {
+    "categorie": "Cuisine - Electroménager",
+    "designation": "Remplacement four encastrable électrique",
+    "unite": "u",
+    "prixTTC": 445.34,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": true
+  },
+  {
+    "categorie": "Cuisine - Electroménager",
+    "designation": "Remplacement vitre de porte de four",
+    "unite": "u",
+    "prixTTC": 91.78,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Cuisine - Electroménager",
+    "designation": "Remplacement grille / plateau de four (la pièce)",
+    "unite": "u",
+    "prixTTC": 26.36,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Cuisine - Electroménager",
+    "designation": "Remplacement bouton de commande (plaque / four)",
+    "unite": "u",
+    "prixTTC": 16.36,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Cuisine - Electroménager",
+    "designation": "Remplacement lave-vaisselle encastrable 12 couverts",
+    "unite": "u",
+    "prixTTC": 507.12,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": true
+  },
+  {
+    "categorie": "Cuisine - Electroménager",
+    "designation": "Remplacement panier / tiroir de lave-vaisselle",
+    "unite": "u",
+    "prixTTC": 54.36,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Cuisine - Electroménager",
+    "designation": "Remplacement réfrigérateur table-top 140 L",
+    "unite": "u",
+    "prixTTC": 321.78,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": true
+  },
+  {
+    "categorie": "Cuisine - Electroménager",
+    "designation": "Remplacement réfrigérateur-congélateur combiné",
+    "unite": "u",
+    "prixTTC": 571.78,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": true
+  },
+  {
+    "categorie": "Cuisine - Electroménager",
+    "designation": "Remplacement joint de porte de réfrigérateur",
+    "unite": "u",
+    "prixTTC": 66.78,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": true
+  },
+  {
+    "categorie": "Cuisine - Electroménager",
+    "designation": "Remplacement clayette / bac de réfrigérateur",
+    "unite": "u",
+    "prixTTC": 24.36,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": true
+  },
+  {
+    "categorie": "Cuisine - Electroménager",
+    "designation": "Remplacement lave-linge 7 kg",
+    "unite": "u",
+    "prixTTC": 473.56,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": true
+  },
+  {
+    "categorie": "Cuisine - Electroménager",
+    "designation": "Remplacement micro-ondes",
+    "unite": "u",
+    "prixTTC": 118.71,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": true
+  },
+  {
+    "categorie": "Peinture - Tapisserie - Sols",
+    "designation": "Peinture murs 2 couches (au m² de mur)",
+    "unite": "m²",
+    "prixTTC": 14.2,
+    "vetuste": "V=7 ans · franchise 2 ans · abattement 16 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Peinture - Tapisserie - Sols",
+    "designation": "Peinture plafond 2 couches (au m²)",
+    "unite": "m²",
+    "prixTTC": 10.9,
+    "vetuste": "V=7 ans · franchise 2 ans · abattement 16 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Peinture - Tapisserie - Sols",
+    "designation": "Sous-couche d'impression (au m²)",
+    "unite": "m²",
+    "prixTTC": 4.2,
+    "vetuste": "V=7 ans · franchise 2 ans · abattement 16 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Peinture - Tapisserie - Sols",
+    "designation": "Enduit de lissage / rebouchage général (au m²)",
+    "unite": "m²",
+    "prixTTC": 8.5,
+    "vetuste": "V=7 ans · franchise 2 ans · abattement 16 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Peinture - Tapisserie - Sols",
+    "designation": "Ponçage et enduit sur murs dégradés (au m²)",
+    "unite": "m²",
+    "prixTTC": 11.0,
+    "vetuste": "V=7 ans · franchise 2 ans · abattement 16 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Peinture - Tapisserie - Sols",
+    "designation": "Retouche de peinture locale (<= 1 m²)",
+    "unite": "u",
+    "prixTTC": 36.0,
+    "vetuste": "V=7 ans · franchise 2 ans · abattement 16 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Peinture - Tapisserie - Sols",
+    "designation": "Rebouchage de fissure / lézarde (au ml)",
+    "unite": "ml",
+    "prixTTC": 18.0,
+    "vetuste": "V=7 ans · franchise 2 ans · abattement 16 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Peinture - Tapisserie - Sols",
+    "designation": "Réparation de trou dans cloison placo (> 5 cm)",
+    "unite": "u",
+    "prixTTC": 55.0,
+    "vetuste": "V=7 ans · franchise 2 ans · abattement 16 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Peinture - Tapisserie - Sols",
+    "designation": "Traitement antifongique + peinture sur tache d'humidité / moisissure (au m²)",
+    "unite": "m²",
+    "prixTTC": 19.5,
+    "vetuste": "V=7 ans · franchise 2 ans · abattement 16 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Peinture - Tapisserie - Sols",
+    "designation": "Application d'isolant anti-nicotine / anti-taches avant peinture (au m²)",
+    "unite": "m²",
+    "prixTTC": 6.5,
+    "vetuste": "V=7 ans · franchise 2 ans · abattement 16 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Peinture - Tapisserie - Sols",
+    "designation": "Peinture de radiateur (le radiateur)",
+    "unite": "u",
+    "prixTTC": 38.0,
+    "vetuste": "V=7 ans · franchise 2 ans · abattement 16 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Peinture - Tapisserie - Sols",
+    "designation": "Peinture d'huisserie / encadrement de porte",
+    "unite": "u",
+    "prixTTC": 52.0,
+    "vetuste": "V=7 ans · franchise 2 ans · abattement 16 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Peinture - Tapisserie - Sols",
+    "designation": "Peinture de fenêtre bois (cadre, 2 faces)",
+    "unite": "u",
+    "prixTTC": 95.0,
+    "vetuste": "V=7 ans · franchise 2 ans · abattement 16 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Peinture - Tapisserie - Sols",
+    "designation": "Peinture de volet bois / persienne (le volet, 2 faces)",
+    "unite": "u",
+    "prixTTC": 118.0,
+    "vetuste": "V=7 ans · franchise 2 ans · abattement 16 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Peinture - Tapisserie - Sols",
+    "designation": "Peinture de garde-corps / ferronnerie (au ml)",
+    "unite": "ml",
+    "prixTTC": 28.0,
+    "vetuste": "V=7 ans · franchise 2 ans · abattement 16 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Peinture - Tapisserie - Sols",
+    "designation": "Peinture de plinthes (au ml)",
+    "unite": "ml",
+    "prixTTC": 6.8,
+    "vetuste": "V=7 ans · franchise 2 ans · abattement 16 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Peinture - Tapisserie - Sols",
+    "designation": "Peinture de placard (intérieur, par élément)",
+    "unite": "u",
+    "prixTTC": 65.0,
+    "vetuste": "V=7 ans · franchise 2 ans · abattement 16 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Peinture - Tapisserie - Sols",
+    "designation": "Peinture de sol de balcon / terrasse (au m²)",
+    "unite": "m²",
+    "prixTTC": 18.5,
+    "vetuste": "V=7 ans · franchise 2 ans · abattement 16 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Peinture - Tapisserie - Sols",
+    "designation": "Dépose de papier peint (au m²)",
+    "unite": "m²",
+    "prixTTC": 6.8,
+    "vetuste": "V=7 ans · franchise 2 ans · abattement 16 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Peinture - Tapisserie - Sols",
+    "designation": "Pose de papier peint standard (au m², fourniture comprise)",
+    "unite": "m²",
+    "prixTTC": 16.5,
+    "vetuste": "V=7 ans · franchise 2 ans · abattement 16 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Peinture - Tapisserie - Sols",
+    "designation": "Pose de toile de verre + peinture (au m²)",
+    "unite": "m²",
+    "prixTTC": 24.5,
+    "vetuste": "V=7 ans · franchise 2 ans · abattement 16 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Peinture - Tapisserie - Sols",
+    "designation": "Remplacement de moquette (au m²)",
+    "unite": "m²",
+    "prixTTC": 42.0,
+    "vetuste": "V=7 ans · franchise 2 ans · abattement 16 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Peinture - Tapisserie - Sols",
+    "designation": "Remplacement de parquet stratifié / flottant (au m², fourniture + pose)",
+    "unite": "m²",
+    "prixTTC": 78.0,
+    "vetuste": "V=20 ans · franchise 5 ans · abattement 5 %/an · résiduel 25 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Peinture - Tapisserie - Sols",
+    "designation": "Remplacement de lames de parquet massif (au m²)",
+    "unite": "m²",
+    "prixTTC": 125.0,
+    "vetuste": "V=20 ans · franchise 5 ans · abattement 5 %/an · résiduel 25 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Peinture - Tapisserie - Sols",
+    "designation": "Ponçage et vitrification de parquet (au m²)",
+    "unite": "m²",
+    "prixTTC": 52.0,
+    "vetuste": "V=20 ans · franchise 5 ans · abattement 5 %/an · résiduel 25 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Peinture - Tapisserie - Sols",
+    "designation": "Remplacement d'un carreau de carrelage (le carreau, jusqu'à 60 x 60)",
+    "unite": "u",
+    "prixTTC": 58.0,
+    "vetuste": "V=20 ans · franchise 5 ans · abattement 5 %/an · résiduel 25 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Peinture - Tapisserie - Sols",
+    "designation": "Réparation d'un éclat / d'une fissure de carrelage (par point)",
+    "unite": "u",
+    "prixTTC": 28.0,
+    "vetuste": "V=20 ans · franchise 5 ans · abattement 5 %/an · résiduel 25 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Peinture - Tapisserie - Sols",
+    "designation": "Remplacement de barre de seuil / seuil de porte",
+    "unite": "u",
+    "prixTTC": 36.78,
+    "vetuste": "V=20 ans · franchise 5 ans · abattement 5 %/an · résiduel 25 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Peinture - Tapisserie - Sols",
+    "designation": "Remplacement de plinthe PVC / MDF peinte (au ml)",
+    "unite": "ml",
+    "prixTTC": 17.5,
+    "vetuste": "V=20 ans · franchise 5 ans · abattement 5 %/an · résiduel 25 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Menuiserie",
+    "designation": "Remplacement porte de placard coulissante (le vantail)",
+    "unite": "u",
+    "prixTTC": 185.34,
+    "vetuste": "V=20 ans · franchise 5 ans · abattement 5 %/an · résiduel 25 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Menuiserie",
+    "designation": "Remplacement porte de placard battante (mélaminé)",
+    "unite": "u",
+    "prixTTC": 113.56,
+    "vetuste": "V=20 ans · franchise 5 ans · abattement 5 %/an · résiduel 25 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Menuiserie",
+    "designation": "Remplacement rail ou galets de porte coulissante",
+    "unite": "u",
+    "prixTTC": 57.67,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Menuiserie",
+    "designation": "Remplacement charnière / paumelle de placard ou de meuble",
+    "unite": "u",
+    "prixTTC": 18.07,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Menuiserie",
+    "designation": "Remplacement étagère / tablette de placard (par tablette)",
+    "unite": "u",
+    "prixTTC": 46.78,
+    "vetuste": "V=20 ans · franchise 5 ans · abattement 5 %/an · résiduel 25 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Menuiserie",
+    "designation": "Remplacement tringle de penderie",
+    "unite": "u",
+    "prixTTC": 27.42,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Menuiserie",
+    "designation": "Réparation de trou dans une porte intérieure (rebouchage + ponçage)",
+    "unite": "u",
+    "prixTTC": 58.56,
+    "vetuste": "V=20 ans · franchise 5 ans · abattement 5 %/an · résiduel 25 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Menuiserie",
+    "designation": "Rabotage / ajustement d'une porte qui frotte",
+    "unite": "u",
+    "prixTTC": 32.67,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Menuiserie",
+    "designation": "Réglage de fenêtre ou porte-fenêtre (ferrage, galets)",
+    "unite": "u",
+    "prixTTC": 32.67,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Menuiserie",
+    "designation": "Remplacement charnière / paumelle de fenêtre",
+    "unite": "u",
+    "prixTTC": 31.78,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Menuiserie",
+    "designation": "Remplacement sangle ou lame de volet roulant (réparation)",
+    "unite": "u",
+    "prixTTC": 80.34,
+    "vetuste": "V=20 ans · franchise 5 ans · abattement 5 %/an · résiduel 25 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Menuiserie",
+    "designation": "Remplacement treuil / manivelle de volet roulant",
+    "unite": "u",
+    "prixTTC": 78.56,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Menuiserie",
+    "designation": "Remplacement moustiquaire de fenêtre",
+    "unite": "u",
+    "prixTTC": 66.78,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Menuiserie",
+    "designation": "Remplacement store banne 3 m (fourniture + pose)",
+    "unite": "u",
+    "prixTTC": 630.68,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": true
+  },
+  {
+    "categorie": "Menuiserie",
+    "designation": "Remplacement toile de store banne",
+    "unite": "u",
+    "prixTTC": 267.12,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": true
+  },
+  {
+    "categorie": "Menuiserie",
+    "designation": "Remplacement store enrouleur intérieur (fenêtre)",
+    "unite": "u",
+    "prixTTC": 43.07,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Menuiserie",
+    "designation": "Remplacement tablette de fenêtre / rebord intérieur (au ml)",
+    "unite": "ml",
+    "prixTTC": 51.14,
+    "vetuste": "V=20 ans · franchise 5 ans · abattement 5 %/an · résiduel 25 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Menuiserie",
+    "designation": "Pose de lambris PVC / habillage mural (au m²)",
+    "unite": "m²",
+    "prixTTC": 78.56,
+    "vetuste": "V=20 ans · franchise 5 ans · abattement 5 %/an · résiduel 25 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Serrurerie",
+    "designation": "Clé de porte d'entrée manquante (reproduction simple)",
+    "unite": "u",
+    "prixTTC": 12.0,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Serrurerie",
+    "designation": "Clé de sécurité à reproduction contrôlée manquante",
+    "unite": "u",
+    "prixTTC": 45.0,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Serrurerie",
+    "designation": "Clé de boîte aux lettres manquante",
+    "unite": "u",
+    "prixTTC": 10.0,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Serrurerie",
+    "designation": "Clé de cave / garage / local manquante",
+    "unite": "u",
+    "prixTTC": 12.0,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Serrurerie",
+    "designation": "Remplacement cylindre européen sécurisé de porte d'entrée (3 clés)",
+    "unite": "u",
+    "prixTTC": 76.78,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Serrurerie",
+    "designation": "Changement de serrure suite à clés non restituées (forfait)",
+    "unite": "u",
+    "prixTTC": 130.34,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Serrurerie",
+    "designation": "Ouverture de porte claquée ou clé perdue (serrurier)",
+    "unite": "u",
+    "prixTTC": 107.12,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Serrurerie",
+    "designation": "Remplacement verrou de sûreté (haut / bas)",
+    "unite": "u",
+    "prixTTC": 57.67,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Serrurerie",
+    "designation": "Remplacement verrou / targette / loquet de porte intérieure",
+    "unite": "u",
+    "prixTTC": 19.07,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Serrurerie",
+    "designation": "Remplacement entrebâilleur / chaîne de porte",
+    "unite": "u",
+    "prixTTC": 23.07,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Serrurerie",
+    "designation": "Remplacement poignée de porte palière (béquille extérieure)",
+    "unite": "u",
+    "prixTTC": 51.78,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Serrurerie",
+    "designation": "Remplacement gâche / contre-plaque de serrure",
+    "unite": "u",
+    "prixTTC": 27.42,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Serrurerie",
+    "designation": "Remplacement ferme-porte",
+    "unite": "u",
+    "prixTTC": 98.56,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Serrurerie",
+    "designation": "Remplacement poignée / serrure de portail",
+    "unite": "u",
+    "prixTTC": 72.67,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Vitrerie - Miroiterie",
+    "designation": "Remplacement miroir <= 0,5 m² (fixation comprise)",
+    "unite": "u",
+    "prixTTC": 66.78,
+    "vetuste": "V=20 ans · franchise 5 ans · abattement 5 %/an · résiduel 25 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Vitrerie - Miroiterie",
+    "designation": "Remplacement miroir de 0,5 à 1 m²",
+    "unite": "u",
+    "prixTTC": 138.56,
+    "vetuste": "V=20 ans · franchise 5 ans · abattement 5 %/an · résiduel 25 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Vitrerie - Miroiterie",
+    "designation": "Remplacement miroir grand format > 1 m²",
+    "unite": "u",
+    "prixTTC": 255.34,
+    "vetuste": "V=20 ans · franchise 5 ans · abattement 5 %/an · résiduel 25 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Vitrerie - Miroiterie",
+    "designation": "Remplacement miroir de porte de placard coulissante",
+    "unite": "u",
+    "prixTTC": 185.34,
+    "vetuste": "V=20 ans · franchise 5 ans · abattement 5 %/an · résiduel 25 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Vitrerie - Miroiterie",
+    "designation": "Remplacement vitre simple <= 0,5 m² (fêlée, cassée)",
+    "unite": "u",
+    "prixTTC": 88.56,
+    "vetuste": "V=20 ans · franchise 5 ans · abattement 5 %/an · résiduel 25 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Vitrerie - Miroiterie",
+    "designation": "Remplacement vitre de porte d'entrée vitrée <= 0,5 m²",
+    "unite": "u",
+    "prixTTC": 103.56,
+    "vetuste": "V=20 ans · franchise 5 ans · abattement 5 %/an · résiduel 25 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Vitrerie - Miroiterie",
+    "designation": "Remplacement tablette en verre (salle de bain, meuble)",
+    "unite": "u",
+    "prixTTC": 56.78,
+    "vetuste": "V=20 ans · franchise 5 ans · abattement 5 %/an · résiduel 25 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Vitrerie - Miroiterie",
+    "designation": "Remplacement porte vitrée de meuble",
+    "unite": "u",
+    "prixTTC": 61.78,
+    "vetuste": "V=20 ans · franchise 5 ans · abattement 5 %/an · résiduel 25 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Mobilier - Meublé",
+    "designation": "Remplacement matelas 140 x 190",
+    "unite": "u",
+    "prixTTC": 338.71,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": true
+  },
+  {
+    "categorie": "Mobilier - Meublé",
+    "designation": "Remplacement matelas 90 x 190",
+    "unite": "u",
+    "prixTTC": 228.71,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": true
+  },
+  {
+    "categorie": "Mobilier - Meublé",
+    "designation": "Remplacement sommier tapissier 140 x 190",
+    "unite": "u",
+    "prixTTC": 213.07,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": true
+  },
+  {
+    "categorie": "Mobilier - Meublé",
+    "designation": "Remplacement canapé 2-3 places",
+    "unite": "u",
+    "prixTTC": 471.78,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": true
+  },
+  {
+    "categorie": "Mobilier - Meublé",
+    "designation": "Remplacement fauteuil",
+    "unite": "u",
+    "prixTTC": 228.71,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": true
+  },
+  {
+    "categorie": "Mobilier - Meublé",
+    "designation": "Remplacement table à manger",
+    "unite": "u",
+    "prixTTC": 271.78,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": true
+  },
+  {
+    "categorie": "Mobilier - Meublé",
+    "designation": "Remplacement chaise (l'unité)",
+    "unite": "u",
+    "prixTTC": 64.36,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Mobilier - Meublé",
+    "designation": "Remplacement table basse",
+    "unite": "u",
+    "prixTTC": 128.71,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Mobilier - Meublé",
+    "designation": "Remplacement bureau",
+    "unite": "u",
+    "prixTTC": 171.78,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": true
+  },
+  {
+    "categorie": "Mobilier - Meublé",
+    "designation": "Remplacement armoire 2 portes",
+    "unite": "u",
+    "prixTTC": 323.56,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": true
+  },
+  {
+    "categorie": "Mobilier - Meublé",
+    "designation": "Remplacement commode",
+    "unite": "u",
+    "prixTTC": 221.78,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": true
+  },
+  {
+    "categorie": "Mobilier - Meublé",
+    "designation": "Remplacement table de chevet",
+    "unite": "u",
+    "prixTTC": 68.71,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Mobilier - Meublé",
+    "designation": "Remplacement lampe de chevet / lampadaire",
+    "unite": "u",
+    "prixTTC": 49.36,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Mobilier - Meublé",
+    "designation": "Remplacement rideaux / voilages (la paire)",
+    "unite": "u",
+    "prixTTC": 68.07,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Mobilier - Meublé",
+    "designation": "Remplacement miroir mural décoratif",
+    "unite": "u",
+    "prixTTC": 73.07,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Mobilier - Meublé",
+    "designation": "Remplacement téléviseur 32 pouces",
+    "unite": "u",
+    "prixTTC": 258.71,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": true
+  },
+  {
+    "categorie": "Divers - Encombrants - Sécurité",
+    "designation": "Évacuation d'encombrants / objets abandonnés (au m³, hors déchetterie)",
+    "unite": "m³",
+    "prixTTC": 70.0,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": true
+  },
+  {
+    "categorie": "Divers - Encombrants - Sécurité",
+    "designation": "Enlèvement et mise en déchetterie - 1 rotation utilitaire (<= 3 m³)",
+    "unite": "u",
+    "prixTTC": 160.68,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": true
+  },
+  {
+    "categorie": "Divers - Encombrants - Sécurité",
+    "designation": "Débarras de cave / garage complet <= 10 m²",
+    "unite": "u",
+    "prixTTC": 214.24,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Divers - Encombrants - Sécurité",
+    "designation": "Désinsectisation cafards / blattes (traitement logement T1-T2)",
+    "unite": "u",
+    "prixTTC": 147.12,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Divers - Encombrants - Sécurité",
+    "designation": "Désinsectisation cafards / blattes (traitement logement T3 et +)",
+    "unite": "u",
+    "prixTTC": 220.68,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Divers - Encombrants - Sécurité",
+    "designation": "Traitement punaises de lit (par pièce, 2 passages)",
+    "unite": "u",
+    "prixTTC": 234.24,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": true
+  },
+  {
+    "categorie": "Divers - Encombrants - Sécurité",
+    "designation": "Dératisation / désinsectisation ponctuelle (forfait)",
+    "unite": "u",
+    "prixTTC": 90.34,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Divers - Encombrants - Sécurité",
+    "designation": "Retrait d'affiches, adhésifs, autocollants, clous et vis (par pièce)",
+    "unite": "u",
+    "prixTTC": 32.67,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Divers - Encombrants - Sécurité",
+    "designation": "Remplacement plaque signalétique / numéro de porte / étiquette de boîte aux lettres",
+    "unite": "u",
+    "prixTTC": 14.71,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Divers - Encombrants - Sécurité",
+    "designation": "Remplacement extincteur",
+    "unite": "u",
+    "prixTTC": 39.36,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Divers - Encombrants - Sécurité",
+    "designation": "Remplacement porte-manteau / patère",
+    "unite": "u",
+    "prixTTC": 23.07,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Divers - Encombrants - Sécurité",
+    "designation": "Remplacement tringle à rideaux (la tringle)",
+    "unite": "u",
+    "prixTTC": 35.42,
+    "vetuste": "V=10 ans · franchise 2 ans · abattement 10 %/an · résiduel 20 %",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Espaces verts",
+    "designation": "Désherbage d'allée gravillonnée / cour (au m²)",
+    "unite": "m²",
+    "prixTTC": 1.6,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Espaces verts",
+    "designation": "Remplacement d'un arbuste / d'une plante manquante (petit sujet)",
+    "unite": "u",
+    "prixTTC": 28.0,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Espaces verts",
+    "designation": "Ramassage de déchets, mégots et feuilles sur terrasse / jardin",
+    "unite": "u",
+    "prixTTC": 16.04,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Taux Horaire",
+    "designation": "Nettoyage - taux horaire (1 heure)",
+    "unite": "u",
+    "prixTTC": 28.08,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Taux Horaire",
+    "designation": "Frais de déplacement artisan (forfait)",
+    "unite": "u",
+    "prixTTC": 33.0,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": false
+  },
+  {
+    "categorie": "Taux Horaire",
+    "designation": "Petites fournitures (visserie, chevilles, mastic) - forfait",
+    "unite": "u",
+    "prixTTC": 8.0,
+    "vetuste": "Aucune (100 % à charge)",
+    "posteLourd": false
+  }
+]

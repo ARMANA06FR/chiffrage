@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0f172a" />
+  <meta name="description" content="EDL 06 IMMO – Assistant Expert en Chiffrage des Dégradations Locatives" />
+  <title>EDL 06 IMMO – Assistant Chiffrage Locatif</title>
+  <link rel="icon" type="image/png" href="public/logo.png" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="public/logo.png" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50: '#eff6ff',
+              100: '#dbeafe',
+              500: '#3b82f6',
+              600: '#2563eb',
+              700: '#1d4ed8',
+              800: '#1e40af',
+              900: '#1e3a8a',
+            },
+            accent: {
+              500: '#f97316',
+              600: '#ea580c',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    [x-cloak] { display: none !important; }
+    .diff-new { background-color: #fef2f2; border-left: 4px solid #ef4444; }
+    .diff-aggravation { background-color: #fff7ed; border-left: 4px solid #f97316; }
+    .diff-same { background-color: #f0fdf4; border-left: 4px solid #22c55e; }
+    .diff-unknown { background-color: #f8fafc; border-left: 4px solid #94a3b8; }
+    .diff-improved { background-color: #ecfdf5; border-left: 4px solid #10b981; }
+    .scrollbar-thin::-webkit-scrollbar { width: 6px; height: 6px; }
+    .scrollbar-thin::-webkit-scrollbar-track { background: #f1f5f9; }
+    .scrollbar-thin::-webkit-scrollbar-thumb { background: #94a3b8; border-radius: 3px; }
+    .photo-thumb { max-height: 120px; object-fit: cover; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased">
+  <div id="app" class="min-h-screen flex flex-col">
+    <!-- Header -->
+    <header class="bg-slate-900 text-white shadow-lg sticky top-0 z-50">
+      <div class="max-w-[1600px] mx-auto px-4 py-3 flex items-center justify-between gap-4">
+        <div class="flex items-center gap-3">
+          <img src="public/logo.png" alt="EDL 06 IMMO" class="h-12 w-12 rounded-lg object-contain bg-white p-1" />
+          <div>
+            <h1 class="text-lg font-bold tracking-tight">EDL 06 IMMO</h1>
+            <p class="text-xs text-slate-300">Assistant Expert en Chiffrage Locatif</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-4 text-sm">
+          <div id="online-badge" class="hidden sm:flex items-center gap-1.5 text-xs px-2 py-1 rounded-full bg-green-900/50 text-green-300">
+            <span class="w-1.5 h-1.5 rounded-full bg-green-400"></span> En ligne
+          </div>
+          <div class="hidden md:block text-right text-slate-300">
+            <div class="font-medium text-white">ARMANA Frédéric</div>
+            <div class="text-xs">SIREN 518 242 540 · La Gaude</div>
+          </div>
+          <button id="btn-dashboard" class="bg-slate-700 hover:bg-slate-600 text-white px-4 py-2 rounded-lg font-medium transition text-sm">
+            📁 Dossiers
+          </button>
+          <button id="btn-new-dossier" class="bg-brand-600 hover:bg-brand-700 text-white px-4 py-2 rounded-lg font-medium transition">
+            Nouveau dossier
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main content -->
+    <main class="flex-1 max-w-[1600px] mx-auto w-full px-4 py-6">
+      <!-- Dashboard -->
+      <section id="section-dashboard" class="hidden space-y-6">
+        <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6">
+          <div class="flex flex-wrap items-center justify-between gap-4 mb-6">
+            <div>
+              <h2 class="text-xl font-semibold">Dossiers sauvegardés</h2>
+              <p class="text-sm text-slate-500">Mémoire locale de cet appareil (IndexedDB)</p>
+            </div>
+            <button id="btn-dash-back" class="text-sm text-slate-500 hover:text-slate-800">← Retour</button>
+          </div>
+          <div id="dashboard-list" class="space-y-3">
+            <div class="text-center text-slate-400 py-10">Chargement…</div>
+          </div>
+        </div>
+        <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-4 flex flex-wrap gap-6 text-sm">
+          <div><span class="text-slate-500">Mémoire métier :</span> <span id="mem-stats" class="font-medium">—</span></div>
+          <div><span class="text-slate-500">Catalogue :</span> <span class="font-medium">246 postes</span></div>
+        </div>
+      </section>
+
+      <!-- Step 1: Import -->
+      <section id="section-import" class="space-y-6">
+        <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6">
+          <h2 class="text-xl font-semibold mb-1">Importation des états des lieux</h2>
+          <p class="text-slate-500 text-sm mb-6">Importez deux fichiers JSON distincts : l’état des lieux d’entrée et l’état des lieux de sortie.</p>
+
+          <div class="grid md:grid-cols-2 gap-6">
+            <!-- Entrée -->
+            <div class="border-2 border-dashed border-slate-300 rounded-xl p-6 hover:border-brand-500 transition" id="drop-entree">
+              <div class="text-center">
+                <div class="text-4xl mb-3">📥</div>
+                <h3 class="font-semibold text-lg mb-1">État des lieux d’entrée</h3>
+                <p class="text-sm text-slate-500 mb-4">Fichier JSON d’entrée</p>
+                <input type="file" id="file-entree" accept=".json,application/json" class="hidden" />
+                <button onclick="document.getElementById('file-entree').click()" class="bg-slate-100 hover:bg-slate-200 text-slate-700 px-4 py-2 rounded-lg text-sm font-medium">
+                  Choisir un fichier
+                </button>
+                <div id="info-entree" class="mt-4 text-sm text-left hidden">
+                  <div class="bg-green-50 text-green-800 rounded-lg p-3">
+                    <div class="font-medium" id="name-entree"></div>
+                    <div class="text-xs mt-1" id="meta-entree"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Sortie -->
+            <div class="border-2 border-dashed border-slate-300 rounded-xl p-6 hover:border-accent-500 transition" id="drop-sortie">
+              <div class="text-center">
+                <div class="text-4xl mb-3">📤</div>
+                <h3 class="font-semibold text-lg mb-1">État des lieux de sortie</h3>
+                <p class="text-sm text-slate-500 mb-4">Fichier JSON de sortie</p>
+                <input type="file" id="file-sortie" accept=".json,application/json" class="hidden" />
+                <button onclick="document.getElementById('file-sortie').click()" class="bg-slate-100 hover:bg-slate-200 text-slate-700 px-4 py-2 rounded-lg text-sm font-medium">
+                  Choisir un fichier
+                </button>
+                <div id="info-sortie" class="mt-4 text-sm text-left hidden">
+                  <div class="bg-orange-50 text-orange-800 rounded-lg p-3">
+                    <div class="font-medium" id="name-sortie"></div>
+                    <div class="text-xs mt-1" id="meta-sortie"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-6 flex flex-wrap items-center gap-4">
+            <button id="btn-load-exemple" class="text-sm text-brand-600 hover:text-brand-800 underline">
+              Charger le dossier exemple (Saint-Aygulf)
+            </button>
+            <button id="btn-comparer" disabled class="ml-auto bg-brand-600 hover:bg-brand-700 disabled:bg-slate-300 disabled:cursor-not-allowed text-white px-6 py-2.5 rounded-lg font-semibold transition">
+              Lancer la comparaison
+            </button>
+          </div>
+        </div>
+
+        <!-- Catalogue status -->
+        <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-4 flex items-center justify-between">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-full bg-green-100 flex items-center justify-center text-green-600 font-bold">✓</div>
+            <div>
+              <div class="font-medium">Base tarifaire chargée</div>
+              <div class="text-sm text-slate-500" id="catalog-count">246 postes · Vétusté intégrée</div>
+            </div>
+          </div>
+          <div class="text-xs text-slate-400">EDL 06 IMMO · Catalogue 2026</div>
+        </div>
+      </section>
+
+      <!-- Step 2: Comparison results (hidden initially) -->
+      <section id="section-results" class="hidden space-y-6">
+        <!-- Summary bar -->
+        <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-4">
+          <div class="flex flex-wrap items-center justify-between gap-4">
+            <div>
+              <h2 class="text-lg font-semibold" id="dossier-title">Dossier en cours</h2>
+              <p class="text-sm text-slate-500" id="dossier-meta"></p>
+            </div>
+            <div class="flex flex-wrap gap-3 text-sm">
+              <div class="bg-red-50 text-red-700 px-3 py-1.5 rounded-lg font-medium">
+                <span id="count-new">0</span> nouvelles
+              </div>
+              <div class="bg-orange-50 text-orange-700 px-3 py-1.5 rounded-lg font-medium">
+                <span id="count-aggrav">0</span> aggravations
+              </div>
+              <div class="bg-slate-100 text-slate-600 px-3 py-1.5 rounded-lg font-medium">
+                <span id="count-indet">0</span> indéterminées
+              </div>
+              <div class="bg-green-50 text-green-700 px-3 py-1.5 rounded-lg font-medium">
+                <span id="count-same">0</span> identiques
+              </div>
+            </div>
+            <button id="btn-back-import" class="text-sm text-slate-500 hover:text-slate-800">← Retour import</button>
+          </div>
+        </div>
+
+        <!-- Filters -->
+        <div class="flex flex-wrap gap-2 items-center">
+          <span class="text-sm text-slate-500 mr-2">Filtrer :</span>
+          <button data-filter="all" class="filter-btn active px-3 py-1.5 rounded-lg text-sm font-medium bg-slate-800 text-white">Toutes</button>
+          <button data-filter="nouvelle" class="filter-btn px-3 py-1.5 rounded-lg text-sm font-medium bg-white border border-slate-200 hover:bg-slate-50">Nouvelles</button>
+          <button data-filter="aggravation" class="filter-btn px-3 py-1.5 rounded-lg text-sm font-medium bg-white border border-slate-200 hover:bg-slate-50">Aggravations</button>
+          <button data-filter="indetermine" class="filter-btn px-3 py-1.5 rounded-lg text-sm font-medium bg-white border border-slate-200 hover:bg-slate-50">Indéterminées</button>
+          <button data-filter="preexistante" class="filter-btn px-3 py-1.5 rounded-lg text-sm font-medium bg-white border border-slate-200 hover:bg-slate-50">Préexistantes</button>
+          <label class="ml-4 flex items-center gap-2 text-sm">
+            <input type="checkbox" id="hide-same" class="rounded" />
+            Masquer les éléments identiques
+          </label>
+        </div>
+
+        <!-- Main comparison layout -->
+        <div class="grid lg:grid-cols-12 gap-6">
+          <!-- Left: Room navigation + Anomaly list -->
+          <div class="lg:col-span-4 space-y-4">
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+              <div class="bg-slate-800 text-white px-4 py-3 font-medium">Pièces</div>
+              <div id="rooms-nav" class="divide-y divide-slate-100 max-h-64 overflow-y-auto scrollbar-thin"></div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+              <div class="bg-slate-800 text-white px-4 py-3 font-medium flex justify-between">
+                <span>Anomalies détectées</span>
+                <span id="anomalies-count" class="text-slate-300 text-sm"></span>
+              </div>
+              <div id="anomalies-list" class="divide-y divide-slate-100 max-h-[500px] overflow-y-auto scrollbar-thin"></div>
+            </div>
+          </div>
+
+          <!-- Right: Detail panel -->
+          <div class="lg:col-span-8">
+            <div id="detail-panel" class="bg-white rounded-xl shadow-sm border border-slate-200 p-6 min-h-[400px]">
+              <div class="text-center text-slate-400 py-20">
+                <div class="text-5xl mb-4">🔍</div>
+                <p>Sélectionnez une anomalie pour afficher le détail,<br>la comparaison et la proposition de chiffrage.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Photo lightbox -->
+    <div id="photo-lightbox" class="hidden fixed inset-0 z-[110] bg-black/90 flex flex-col items-center justify-center p-4" role="dialog" aria-modal="true">
+      <div class="w-full max-w-5xl flex items-center justify-between text-white mb-3">
+        <span id="lightbox-caption" class="text-sm text-slate-300"></span>
+        <button type="button" id="lightbox-close" class="bg-white/10 hover:bg-white/20 text-white px-3 py-1.5 rounded-lg text-sm">Fermer ✕</button>
+      </div>
+      <img id="lightbox-img" src="" alt="Photo" class="max-h-[85vh] max-w-full object-contain rounded-lg shadow-2xl" />
+      <div class="mt-3 flex gap-2">
+        <button type="button" id="lightbox-prev" class="bg-white/10 hover:bg-white/20 text-white px-4 py-2 rounded-lg text-sm">← Précédente</button>
+        <button type="button" id="lightbox-next" class="bg-white/10 hover:bg-white/20 text-white px-4 py-2 rounded-lg text-sm">Suivante →</button>
+      </div>
+    </div>
+
+    <!-- Report preview modal -->
+    <div id="section-report-preview" class="hidden fixed inset-0 z-[100] bg-black/50 flex items-start justify-center overflow-y-auto p-4">
+      <div class="bg-white rounded-xl shadow-2xl w-full max-w-4xl my-8">
+        <div class="sticky top-0 bg-white border-b border-slate-200 px-6 py-4 flex flex-wrap items-center justify-between gap-3 rounded-t-xl z-10">
+          <div>
+            <h2 class="text-lg font-semibold">Aperçu du rapport</h2>
+            <p class="text-xs text-slate-500">Modifiez le texte libre ci-dessous avant export PDF ou Excel</p>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <button type="button" id="btn-preview-pdf" class="bg-brand-600 hover:bg-brand-700 text-white px-3 py-1.5 rounded-lg text-sm">📄 Export PDF</button>
+            <button type="button" id="btn-preview-excel" class="bg-green-600 hover:bg-green-700 text-white px-3 py-1.5 rounded-lg text-sm">📊 Export Excel</button>
+            <button type="button" id="btn-preview-close" class="bg-slate-100 hover:bg-slate-200 text-slate-700 px-3 py-1.5 rounded-lg text-sm">Fermer</button>
+          </div>
+        </div>
+        <div class="p-6 space-y-4">
+          <div>
+            <label class="block text-xs font-medium text-slate-500 mb-1">Titre du rapport</label>
+            <input type="text" id="report-title" class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm" />
+          </div>
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs font-medium text-slate-500 mb-1">Introduction / méthodologie</label>
+              <textarea id="report-intro" rows="4" class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm"></textarea>
+            </div>
+            <div>
+              <label class="block text-xs font-medium text-slate-500 mb-1">Observations de l’expert</label>
+              <textarea id="report-observations" rows="4" class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm"></textarea>
+            </div>
+          </div>
+          <div>
+            <label class="block text-xs font-medium text-slate-500 mb-1">Réserves et mentions légales</label>
+            <textarea id="report-reserves" rows="4" class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm"></textarea>
+          </div>
+          <div>
+            <label class="block text-xs font-medium text-slate-500 mb-1">Conclusion</label>
+            <textarea id="report-conclusion" rows="3" class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm"></textarea>
+          </div>
+          <div class="bg-slate-50 rounded-lg border border-slate-200 p-4">
+            <div class="text-xs font-semibold text-slate-500 uppercase mb-2">Aperçu chiffrage (non éditable ici – modifier via le tableau)</div>
+            <div id="report-preview-chiffrage" class="text-sm overflow-x-auto"></div>
+          </div>
+          <div class="bg-slate-50 rounded-lg border border-slate-200 p-4">
+            <div class="text-xs font-semibold text-slate-500 uppercase mb-2">Aperçu anomalies (synthèse)</div>
+            <div id="report-preview-anomalies" class="text-sm max-h-48 overflow-y-auto"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-slate-400 text-xs py-4 mt-auto">
+      <div class="max-w-[1600px] mx-auto px-4 flex flex-wrap justify-between gap-2">
+        <div>EDL 06 IMMO · ARMANA Frédéric · 485, chemin Thomas Garbies · 06610 La Gaude · SIREN 518 242 540</div>
+        <div>Assistant Expert en Chiffrage des Dégradations Locatives · v1.7 (lightbox photos)</div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="src/storage.js"></script>
+  <script src="src/legal.js"></script>
+  <script src="src/memory.js"></script>
+  <script src="src/photo.js"></script>
+  <script src="src/quantities.js"></script>
+  <script src="src/parser.js"></script>
+  <script src="src/comparator.js"></script>
+  <script src="src/catalog.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.8.2/jspdf.plugin.autotable.min.js"></script>
+  <script src="src/app.js"></script>
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('./sw.js').catch(console.warn);
+      });
+    }
+    function updateOnlineBadge() {
+      const el = document.getElementById('online-badge');
+      if (!el) return;
+      if (navigator.onLine) {
+        el.className = 'hidden sm:flex items-center gap-1.5 text-xs px-2 py-1 rounded-full bg-green-900/50 text-green-300';
+        el.innerHTML = '<span class="w-1.5 h-1.5 rounded-full bg-green-400"></span> En ligne';
+      } else {
+        el.className = 'hidden sm:flex items-center gap-1.5 text-xs px-2 py-1 rounded-full bg-amber-900/50 text-amber-300';
+        el.innerHTML = '<span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span> Hors ligne';
+      }
+    }
+    window.addEventListener('online', updateOnlineBadge);
+    window.addEventListener('offline', updateOnlineBadge);
+    updateOnlineBadge();
+  </script>
+</body>
+</html>
