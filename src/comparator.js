@@ -86,6 +86,9 @@ function compareEdls(edlEntree, edlSortie) {
   const duree = (typeof EDLLegal !== 'undefined')
     ? EDLLegal.calcDureeLocationAnnees(edlEntree.date, edlSortie.date)
     : null;
+  const dureeDetail = (typeof EDLLegal !== 'undefined' && EDLLegal.calcDureeDetaillee)
+    ? EDLLegal.calcDureeDetaillee(edlEntree.date, edlSortie.date)
+    : null;
   const ctx = { dureeLocationAnnees: duree };
 
   for (const a of anomalies) {
@@ -98,18 +101,28 @@ function compareEdls(edlEntree, edlSortie) {
     }
   }
 
+  const locataires = [
+    ...(edlSortie.meta?.locataires || []),
+    ...(edlEntree.meta?.locataires || [])
+  ].filter((s, i, arr) => s && arr.indexOf(s) === i);
+
   return {
     anomalies,
     pieces: Array.from(piecesMap.values()),
     stats,
     dureeLocationAnnees: duree,
+    dureeDetail,
     meta: {
       adresse: edlSortie.meta?.adresse || edlEntree.meta?.adresse,
       client: edlSortie.meta?.client || edlEntree.meta?.client,
       dateEntree: edlEntree.date,
       dateSortie: edlSortie.date,
       reference: edlSortie.reference || edlEntree.reference,
-      typeBien: edlSortie.meta?.typeBien || edlEntree.meta?.typeBien
+      typeBien: edlSortie.meta?.typeBien || edlEntree.meta?.typeBien,
+      locataires,
+      nouvelleAdresse: edlSortie.meta?.nouvelleAdresse || edlEntree.meta?.nouvelleAdresse || '',
+      locataireEmail: edlSortie.meta?.locataireEmail || edlEntree.meta?.locataireEmail || '',
+      locataireTel: edlSortie.meta?.locataireTel || edlEntree.meta?.locataireTel || ''
     }
   };
 }

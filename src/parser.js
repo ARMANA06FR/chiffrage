@@ -233,7 +233,13 @@ function parseEdlJson(raw, type) {
       typeBien: [v.typ, v.sousType, v.meub].filter(Boolean).join(' · '),
       expert: v.sgXn || 'ARMANA Frédéric',
       siret: v.sgXsiret || '518 242 540 000 46',
-      adresseExpert: v.sgXadr || '485, chemin Thomas Garbies 06610 La Gaude'
+      adresseExpert: v.sgXadr || '485, chemin Thomas Garbies 06610 La Gaude',
+      locataires: [v.sorrep, v.entrep, v.sor, v.ent]
+        .map(s => (s || '').trim())
+        .filter((s, i, arr) => s && arr.indexOf(s) === i),
+      locataireEmail: (v.sorem || v.entem || '').trim(),
+      locataireTel: (v.sorte || v.entte || '').trim(),
+      nouvelleAdresse: [v.nadr, [v.ncp, v.nville].filter(Boolean).join(' ')].filter(Boolean).join(', ').trim()
     },
     pieces,
     observationsGenerales,

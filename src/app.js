@@ -135,11 +135,15 @@ function runComparison() {
 function renderSummary() {
   const c = state.comparison;
   document.getElementById('dossier-title').textContent = c.meta.adresse || 'Dossier en cours';
-  const dureeStr = c.dureeLocationAnnees != null ? ` · Durée ${c.dureeLocationAnnees} an(s)` : '';
+  const fmt = (d) => (typeof EDLLegal !== 'undefined' && EDLLegal.formatDateFR) ? EDLLegal.formatDateFR(d) : (d || '—');
+  const dureeStr = c.dureeDetail?.label
+    ? ` · Durée ${c.dureeDetail.label}`
+    : (c.dureeLocationAnnees != null ? ` · Durée ${c.dureeLocationAnnees} an(s)` : '');
   const cpt = state.edlSortie?.compteurs?.electricite;
   const cptStr = cpt?.index ? ` · Élec. index ${cpt.index}` : '';
+  const locStr = (c.meta.locataires && c.meta.locataires.length) ? ` · Loc. ${c.meta.locataires.join(', ')}` : '';
   document.getElementById('dossier-meta').textContent =
-    `Réf. ${c.meta.reference || '—'} · Entrée ${c.meta.dateEntree || '—'} → Sortie ${c.meta.dateSortie || '—'}${dureeStr}${cptStr} · ${c.meta.client || ''} · ${c.meta.typeBien || ''}`;
+    `Réf. ${c.meta.reference || '—'} · Entrée ${fmt(c.meta.dateEntree)} → Sortie ${fmt(c.meta.dateSortie)}${dureeStr}${locStr}${cptStr} · ${c.meta.client || ''} · ${c.meta.typeBien || ''}`;
   document.getElementById('count-new').textContent = c.stats.nouvelle;
   document.getElementById('count-aggrav').textContent = c.stats.aggravation;
   document.getElementById('count-indet').textContent = c.stats.indetermine + (c.stats.manquant || 0);
@@ -857,8 +861,11 @@ function generateReportPDF() {
     <strong>Client / Bailleur :</strong> ${meta.client || '—'}<br>
     <strong>Référence :</strong> ${meta.reference || '—'} · 
     <strong>Type :</strong> ${meta.typeBien || '—'}<br>
-    <strong>État des lieux d’entrée :</strong> ${meta.dateEntree || '—'} · 
-    <strong>État des lieux de sortie :</strong> ${meta.dateSortie || '—'}
+    <strong>État des lieux d’entrée :</strong> ${(typeof EDLLegal !== 'undefined' ? EDLLegal.formatDateFR(meta.dateEntree) : meta.dateEntree) || '—'} · 
+    <strong>État des lieux de sortie :</strong> ${(typeof EDLLegal !== 'undefined' ? EDLLegal.formatDateFR(meta.dateSortie) : meta.dateSortie) || '—'}<br>
+    ${state.comparison.dureeDetail?.label ? '<strong>Durée d’occupation :</strong> ' + state.comparison.dureeDetail.label + '<br>' : ''}
+    ${(meta.locataires && meta.locataires.length) ? '<strong>Locataire(s) :</strong> ' + meta.locataires.join(', ') + '<br>' : ''}
+    ${meta.nouvelleAdresse ? '<strong>Nouvelle adresse :</strong> ' + meta.nouvelleAdresse + '<br>' : ''}
   </div>
 
   <h2>1. Chiffrage proposé</h2>
@@ -890,6 +897,32 @@ function generateReportPDF() {
     </tbody>
   </table>`}
 
+  <h2>Annexe – Détail des dégradations chiffrées</h2>
+  <p class="small">Comparaison entrée / sortie pour chaque poste validé.</p>
+  ${lines.filter(l => l.anomalyId).map(l => {
+    const a = anomalies.find(x => x.id === l.anomalyId);
+    if (!a) return '';
+    const dE = (typeof EDLLegal !== 'undefined' ? EDLLegal.formatDateFR(meta.dateEntree) : meta.dateEntree) || '';
+    const dS = (typeof EDLLegal !== 'undefined' ? EDLLegal.formatDateFR(meta.dateSortie) : meta.dateSortie) || '';
+    return `<div style="border:1px solid #e2e8f0;border-radius:8px;padding:12px;margin-bottom:12px;page-break-inside:avoid">
+      <div style="font-weight:600;margin-bottom:6px">${a.pieceNom || ''} – ${a.designation || l.designation}</div>
+      <div class="small" style="margin-bottom:8px">${TYPE_LABELS[a.type] || a.type} · ${QUALIF_LABELS[l.qualification] || l.qualification || ''} · ${l.montantTTC.toFixed(2)} € TTC</div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+        <div style="background:#f8fafc;padding:8px;border-radius:6px">
+          <div class="small" style="font-weight:600;color:#1e3a8a">ENTRÉE · ${dE}</div>
+          <div>État : ${a.etatEntreeLabel || '—'}</div>
+          <div class="small">Observation : ${a.observationEntree || '—'}</div>
+        </div>
+        <div style="background:#fff7ed;padding:8px;border-radius:6px">
+          <div class="small" style="font-weight:600;color:#c2410c">SORTIE · ${dS}</div>
+          <div>État : ${a.etatSortieLabel || '—'}</div>
+          <div class="small">Observation : ${a.observationSortie || '—'}</div>
+        </div>
+      </div>
+      <div class="small" style="margin-top:6px">Chiffrage : ${l.designation} · Qté ${l.quantite} · ${l.montantTTC.toFixed(2)} € TTC</div>
+    </div>`;
+  }).join('')}
+
   <h2>2. Réserves et observations</h2>
   <p class="small">
     Ce document est un outil d’aide à la décision. Les montants sont indicatifs et issus du catalogue tarifaire EDL 06 IMMO.
@@ -905,8 +938,7 @@ function generateReportPDF() {
       EDL 06 IMMO
     </div>
     <div class="small" style="text-align:right">
-      Date : ${new Date().toLocaleDateString('fr-FR')}<br>
-      Signature :
+      Date : ${(typeof EDLLegal !== 'undefined' ? EDLLegal.formatDateFR(new Date().toISOString()) : new Date().toLocaleDateString('fr-FR'))}
     </div>
   </div>
 </body>
@@ -1122,17 +1154,28 @@ async function generateReportPDFNative() {
   doc.text('485, chemin Thomas Garbies · 06610 La Gaude', 36, 27);
   doc.text('Expert en état des lieux locatif', 36, 31);
 
+  const fmtDate = (d) => (typeof EDLLegal !== 'undefined' && EDLLegal.formatDateFR)
+    ? EDLLegal.formatDateFR(d) : (d || '-');
+  const dateEntreeFR = fmtDate(meta.dateEntree);
+  const dateSortieFR = fmtDate(meta.dateSortie);
+  const dureeLabel = state.comparison.dureeDetail?.label
+    || (state.comparison.dureeLocationAnnees != null
+      ? state.comparison.dureeLocationAnnees + ' an(s)' : null);
+  const locatairesStr = (meta.locataires && meta.locataires.length)
+    ? meta.locataires.join(', ') : '';
+  const nouvelleAdr = meta.nouvelleAdresse || '';
+
   doc.setFontSize(8);
   doc.text('Rapport de chiffrage', pageW - 14, 18, { align: 'right' });
-  doc.text(new Date().toLocaleDateString('fr-FR'), pageW - 14, 23, { align: 'right' });
-  if (state.comparison.dureeLocationAnnees != null) {
-    doc.text('Durée : ' + state.comparison.dureeLocationAnnees + ' an(s)', pageW - 14, 28, { align: 'right' });
+  doc.text(fmtDate(new Date().toISOString()), pageW - 14, 23, { align: 'right' });
+  if (dureeLabel) {
+    doc.text('Duree : ' + dureeLabel, pageW - 14, 28, { align: 'right' });
   }
 
   y = 42;
   doc.setFontSize(13);
   doc.setTextColor(30, 41, 59);
-  doc.text((state.reportText?.title || 'Chiffrage des dégradations locatives').slice(0, 80), 14, y);
+  doc.text((state.reportText?.title || 'Chiffrage des degradations locatives').slice(0, 80), 14, y);
   y += 8;
   doc.setFontSize(9);
   doc.setTextColor(71, 85, 105);
@@ -1140,8 +1183,11 @@ async function generateReportPDFNative() {
     'Adresse : ' + (meta.adresse || '-'),
     'Client / Bailleur : ' + (meta.client || '-'),
     'Reference : ' + (meta.reference || '-') + '  |  Type : ' + (meta.typeBien || '-'),
-    'Entree : ' + (meta.dateEntree || '-') + '  ->  Sortie : ' + (meta.dateSortie || '-')
+    'Entree : ' + dateEntreeFR + '  ->  Sortie : ' + dateSortieFR
   ];
+  if (dureeLabel) metaLines.push('Duree d\'occupation : ' + dureeLabel);
+  if (locatairesStr) metaLines.push('Locataire(s) : ' + locatairesStr);
+  if (nouvelleAdr) metaLines.push('Nouvelle adresse : ' + nouvelleAdr);
   metaLines.forEach(t => { doc.text(t, 14, y); y += 5; });
 
   y += 4;
@@ -1183,7 +1229,7 @@ async function generateReportPDFNative() {
   if (typeof doc.autoTable === 'function') {
     doc.autoTable({
       startY: y,
-      head: [['Pièce', 'Désignation', 'Qté', 'P.U. TTC', 'Vétusté', 'Montant TTC']],
+      head: [['Piece', 'Designation', 'Qte', 'P.U. TTC', 'Vetuste', 'Montant TTC']],
       body: chRows,
       styles: { fontSize: 8, cellPadding: 1.5 },
       headStyles: { fillColor: [30, 58, 138], textColor: 255 },
@@ -1192,13 +1238,95 @@ async function generateReportPDFNative() {
     y = doc.lastAutoTable.finalY + 10;
   }
 
+  // --- Annexe : detail entree / sortie pour chaque ligne chiffree ---
+  const anomById = {};
+  (anomalies || []).forEach(a => { anomById[a.id] = a; });
+  const annexLines = lines.filter(l => l.anomalyId && anomById[l.anomalyId]);
+
+  if (annexLines.length) {
+    doc.addPage();
+    y = 20;
+    doc.setFontSize(12);
+    doc.setTextColor(30, 41, 59);
+    doc.text('Annexe - Detail des degradations chiffrees', 14, y);
+    y += 6;
+    doc.setFontSize(8);
+    doc.setTextColor(100);
+    doc.text('Comparaison etat des lieux d\'entree / sortie pour chaque poste valide', 14, y);
+    y += 8;
+
+    for (const l of annexLines) {
+      const a = anomById[l.anomalyId];
+      if (!a) continue;
+      if (y > 250) { doc.addPage(); y = 20; }
+
+      doc.setFillColor(241, 245, 249);
+      doc.rect(14, y - 4, pageW - 28, 7, 'F');
+      doc.setFontSize(9);
+      doc.setTextColor(30, 41, 59);
+      doc.text((a.pieceNom || '') + '  |  ' + (a.designation || l.designation || ''), 16, y);
+      y += 6;
+
+      doc.setFontSize(8);
+      doc.setTextColor(71, 85, 105);
+      const qualif = (QUALIF_LABELS[l.qualification] || l.qualification || '');
+      doc.text(
+        'Type : ' + (TYPE_LABELS[a.type] || a.type || '-') +
+        '  |  Qualification : ' + qualif +
+        '  |  Montant : ' + l.montantTTC.toFixed(2) + ' EUR',
+        16, y
+      );
+      y += 5;
+
+      // Deux colonnes texte Entree / Sortie
+      const colW = (pageW - 32) / 2;
+      const leftX = 16;
+      const rightX = 16 + colW + 4;
+      const etatE = a.etatEntreeLabel || '-';
+      const etatS = a.etatSortieLabel || '-';
+      const obsE = (a.observationEntree || '-').toString();
+      const obsS = (a.observationSortie || '-').toString();
+
+      doc.setFontSize(8);
+      doc.setTextColor(30, 58, 138);
+      doc.text('ENTREE  ' + dateEntreeFR, leftX, y);
+      doc.setTextColor(194, 65, 12);
+      doc.text('SORTIE  ' + dateSortieFR, rightX, y);
+      y += 4;
+
+      doc.setTextColor(71, 85, 105);
+      doc.text('Etat : ' + etatE, leftX, y);
+      doc.text('Etat : ' + etatS, rightX, y);
+      y += 4;
+
+      const obsELines = doc.splitTextToSize('Observation : ' + obsE, colW - 2);
+      const obsSLines = doc.splitTextToSize('Observation : ' + obsS, colW - 2);
+      const maxObs = Math.max(obsELines.length, obsSLines.length);
+      doc.text(obsELines, leftX, y);
+      doc.text(obsSLines, rightX, y);
+      y += maxObs * 3.5 + 3;
+
+      doc.setTextColor(30, 41, 59);
+      doc.text(
+        'Chiffrage : ' + (l.designation || '').slice(0, 50) +
+        '  |  Qte ' + l.quantite + '  |  ' + l.montantTTC.toFixed(2) + ' EUR TTC',
+        16, y
+      );
+      y += 8;
+      // separateur
+      doc.setDrawColor(226, 232, 240);
+      doc.line(14, y - 3, pageW - 14, y - 3);
+    }
+  }
+
   if (y > 250) { doc.addPage(); y = 20; }
   doc.setFontSize(11);
+  doc.setTextColor(30, 41, 59);
   doc.text('2. Reserves', 14, y);
   y += 6;
   doc.setFontSize(8);
   doc.setTextColor(71, 85, 105);
-  const reservesTxt = state.reportText?.reserves || 'Document d’aide à la décision. Montants issus du catalogue EDL 06 IMMO.';
+  const reservesTxt = state.reportText?.reserves || 'Document d\'aide a la decision. Montants issus du catalogue EDL 06 IMMO.';
   const reserves = doc.splitTextToSize(reservesTxt, pageW - 28);
   doc.text(reserves, 14, y);
   y += reserves.length * 4 + 6;
@@ -1214,14 +1342,13 @@ async function generateReportPDFNative() {
 
   doc.setFontSize(9);
   doc.setTextColor(30, 41, 59);
-  doc.text('L’expert', 14, y);
-  doc.text('ARMANA Frédéric – EDL 06 IMMO', 14, y + 5);
-  doc.text('Date : ' + new Date().toLocaleDateString('fr-FR'), pageW - 14, y, { align: 'right' });
-  doc.text('Signature :', pageW - 14, y + 5, { align: 'right' });
+  doc.text('L\'expert', 14, y);
+  doc.text('ARMANA Frederic - EDL 06 IMMO', 14, y + 5);
+  doc.text('Date : ' + fmtDate(new Date().toISOString()), pageW - 14, y, { align: 'right' });
 
   const filename = `Rapport_EDL06_${(meta.reference || 'dossier').replace(/\s+/g, '_')}_${new Date().toISOString().slice(0, 10)}.pdf`;
   doc.save(filename);
-  showToast('PDF téléchargé : ' + filename);
+  showToast('PDF telecharge : ' + filename);
 }
 
 // Override button to prefer native PDF

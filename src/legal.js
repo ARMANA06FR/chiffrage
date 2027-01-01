@@ -109,7 +109,7 @@ function qualifyAnomaly(anomaly, context = {}) {
 }
 
 /**
- * Durée de location en années (décimal)
+ * Durée de location en années (décimal) – pour vétusté
  */
 function calcDureeLocationAnnees(dateEntree, dateSortie) {
   if (!dateEntree || !dateSortie) return null;
@@ -120,4 +120,43 @@ function calcDureeLocationAnnees(dateEntree, dateSortie) {
   return Math.round((days / 365.25) * 100) / 100;
 }
 
-window.EDLLegal = { qualifyAnomaly, calcDureeLocationAnnees, QUALIF_RULES };
+/**
+ * Durée arrondie au mois le plus proche : { annees, mois, label }
+ * Ex. 2 ans et 9 mois
+ */
+function calcDureeDetaillee(dateEntree, dateSortie) {
+  if (!dateEntree || !dateSortie) return null;
+  const d1 = new Date(dateEntree);
+  const d2 = new Date(dateSortie);
+  if (isNaN(d1) || isNaN(d2) || d2 <= d1) return null;
+  let months = (d2.getFullYear() - d1.getFullYear()) * 12 + (d2.getMonth() - d1.getMonth());
+  // arrondi au mois le plus proche selon le jour
+  if (d2.getDate() - d1.getDate() >= 15) months += 1;
+  else if (d2.getDate() - d1.getDate() < -15) months -= 1;
+  if (months < 0) months = 0;
+  const annees = Math.floor(months / 12);
+  const mois = months % 12;
+  const parts = [];
+  if (annees > 0) parts.push(annees + (annees > 1 ? ' ans' : ' an'));
+  if (mois > 0) parts.push(mois + (mois > 1 ? ' mois' : ' mois'));
+  if (!parts.length) parts.push('moins d\'1 mois');
+  return { annees, mois, totalMois: months, label: parts.join(' et ') };
+}
+
+/** Format date ISO ou Date → JJ-MM-AAAA */
+function formatDateFR(dateStr) {
+  if (!dateStr) return '-';
+  const d = new Date(dateStr);
+  if (isNaN(d)) {
+    // already formatted or partial
+    const m = String(dateStr).match(/^(\d{4})-(\d{2})-(\d{2})/);
+    if (m) return m[3] + '-' + m[2] + '-' + m[1];
+    return String(dateStr);
+  }
+  const jj = String(d.getDate()).padStart(2, '0');
+  const mm = String(d.getMonth() + 1).padStart(2, '0');
+  const aaaa = d.getFullYear();
+  return jj + '-' + mm + '-' + aaaa;
+}
+
+window.EDLLegal = { qualifyAnomaly, calcDureeLocationAnnees, calcDureeDetaillee, formatDateFR, QUALIF_RULES };

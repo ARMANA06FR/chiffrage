@@ -117,3 +117,10 @@ SIREN 518 242 540
 - Recherche catalogue dynamique (saisie)
 - Rapport PDF sans tableau de synthèse des anomalies
 - Dates Entrée/Sortie sans caractère parasite dans le PDF
+
+### v1.9
+- Annexe PDF : détail entrée/sortie par dégradation chiffrée
+- Dates JJ-MM-AAAA
+- Durée d'occupation en années et mois
+- Locataire(s) + nouvelle adresse dans le rapport
+- Suppression de la mention Signature
