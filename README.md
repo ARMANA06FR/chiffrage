@@ -112,3 +112,8 @@ SIREN 518 242 540
 ### Correctif v1.7
 - Visionneuse photo intégrée (lightbox) : plus d’ouverture about:blank sur les photos base64
 - Navigation Précédente / Suivante, Échap pour fermer
+
+### v1.8
+- Recherche catalogue dynamique (saisie)
+- Rapport PDF sans tableau de synthèse des anomalies
+- Dates Entrée/Sortie sans caractère parasite dans le PDF

@@ -1,4 +1,4 @@
-const CACHE = 'edl06-immo-v7';
+const CACHE = 'edl06-immo-v1.8';
 const ASSETS = [
   './',
   './index.html',

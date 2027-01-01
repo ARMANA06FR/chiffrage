@@ -420,6 +420,19 @@ async function renderDetail(id) {
 
   document.getElementById('btn-catalog-search')?.addEventListener('click', runSearch);
   searchInput?.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); runSearch(); } });
+  // Recherche dynamique (saisie)
+  let searchTimer = null;
+  searchInput?.addEventListener('input', () => {
+    clearTimeout(searchTimer);
+    const q = searchInput.value || '';
+    if (q.trim().length < 2) {
+      searchResults.classList.add('hidden');
+      searchResults.innerHTML = '';
+      searchHits = [];
+      return;
+    }
+    searchTimer = setTimeout(runSearch, 200);
+  });
 
   function getSelectedPost() {
     const checked = document.querySelector('input[name="post-suggest"]:checked');
@@ -848,41 +861,7 @@ function generateReportPDF() {
     <strong>État des lieux de sortie :</strong> ${meta.dateSortie || '—'}
   </div>
 
-  <h2>1. Synthèse des anomalies détectées</h2>
-  <p class="small">
-    Nouvelles : ${state.comparison.stats.nouvelle || 0} · 
-    Aggravations : ${state.comparison.stats.aggravation || 0} · 
-    Préexistantes : ${state.comparison.stats.preexistante || 0} · 
-    Indéterminées / manquants : ${(state.comparison.stats.indetermine || 0) + (state.comparison.stats.manquant || 0)}
-  </p>
-  <table>
-    <thead>
-      <tr>
-        <th>Pièce</th>
-        <th>Élément</th>
-        <th>Type</th>
-        <th>Nature</th>
-        <th>Qualification</th>
-        <th>Statut</th>
-      </tr>
-    </thead>
-    <tbody>
-      ${anomalies.map(a => {
-        const d = state.decisions[a.id] || {};
-        const badgeClass = a.type === 'nouvelle' ? 'badge-new' : a.type === 'aggravation' ? 'badge-agg' : 'badge-pre';
-        return `<tr>
-          <td>${a.pieceNom}</td>
-          <td>${a.designation}</td>
-          <td><span class="badge ${badgeClass}">${TYPE_LABELS[a.type] || a.type}</span></td>
-          <td>${(a.nature || '').substring(0, 80)}</td>
-          <td>${QUALIF_LABELS[d.qualification || a.qualificationProposee] || ''}</td>
-          <td>${d.statut || a.statut}</td>
-        </tr>`;
-      }).join('')}
-    </tbody>
-  </table>
-
-  <h2>2. Chiffrage proposé</h2>
+  <h2>1. Chiffrage proposé</h2>
   ${lines.length === 0 ? '<p class="small">Aucun poste chiffré validé.</p>' : `
   <table>
     <thead>
@@ -911,7 +890,7 @@ function generateReportPDF() {
     </tbody>
   </table>`}
 
-  <h2>3. Réserves et observations</h2>
+  <h2>2. Réserves et observations</h2>
   <p class="small">
     Ce document est un outil d’aide à la décision. Les montants sont indicatifs et issus du catalogue tarifaire EDL 06 IMMO.
     La vétusté est appliquée selon les règles du catalogue ; l’âge exact des éléments n’étant pas toujours connu, le coefficient maximal a pu être retenu.
@@ -1158,10 +1137,10 @@ async function generateReportPDFNative() {
   doc.setFontSize(9);
   doc.setTextColor(71, 85, 105);
   const metaLines = [
-    'Adresse : ' + (meta.adresse || '—'),
-    'Client / Bailleur : ' + (meta.client || '—'),
-    'Référence : ' + (meta.reference || '—') + '  ·  Type : ' + (meta.typeBien || '—'),
-    'Entrée : ' + (meta.dateEntree || '—') + '  →  Sortie : ' + (meta.dateSortie || '—')
+    'Adresse : ' + (meta.adresse || '-'),
+    'Client / Bailleur : ' + (meta.client || '-'),
+    'Reference : ' + (meta.reference || '-') + '  |  Type : ' + (meta.typeBien || '-'),
+    'Entree : ' + (meta.dateEntree || '-') + '  ->  Sortie : ' + (meta.dateSortie || '-')
   ];
   metaLines.forEach(t => { doc.text(t, 14, y); y += 5; });
 
@@ -1185,59 +1164,21 @@ async function generateReportPDFNative() {
   }
 
   y += 2;
-  doc.setFontSize(11);
-  doc.setTextColor(30, 41, 59);
-  doc.text('1. Synthèse des anomalies', 14, y);
-  y += 2;
-
-  const anomRows = anomalies.slice(0, 40).map(a => {
-    const d = state.decisions[a.id] || {};
-    return [
-      a.pieceNom || '',
-      (a.designation || '').slice(0, 28),
-      TYPE_LABELS[a.type] || a.type,
-      (a.nature || '').slice(0, 40),
-      (QUALIF_LABELS[d.qualification || a.qualificationProposee] || '').slice(0, 22),
-      d.statut || a.statut || ''
-    ];
-  });
-
-  if (typeof doc.autoTable === 'function') {
-    doc.autoTable({
-      startY: y,
-      head: [['Pièce', 'Élément', 'Type', 'Nature', 'Qualification', 'Statut']],
-      body: anomRows,
-      styles: { fontSize: 7, cellPadding: 1.5 },
-      headStyles: { fillColor: [30, 58, 138], textColor: 255 },
-      margin: { left: 14, right: 14 }
-    });
-    y = doc.lastAutoTable.finalY + 10;
-  } else {
-    y += 6;
-    anomRows.forEach(r => {
-      doc.setFontSize(7);
-      doc.text(r.join(' | ').slice(0, 110), 14, y);
-      y += 4;
-      if (y > 270) { doc.addPage(); y = 20; }
-    });
-    y += 6;
-  }
-
   if (y > 250) { doc.addPage(); y = 20; }
   doc.setFontSize(11);
   doc.setTextColor(30, 41, 59);
-  doc.text('2. Chiffrage proposé', 14, y);
+  doc.text('1. Chiffrage propose', 14, y);
   y += 2;
 
   const chRows = lines.map(l => [
     l.pieceNom || '',
     (l.designation || '').slice(0, 45),
     String(l.quantite),
-    l.prixUnitaireTTC.toFixed(2) + ' €',
-    l.coefficientVetuste < 1 ? (l.coefficientVetuste * 100).toFixed(0) + ' %' : '—',
-    l.montantTTC.toFixed(2) + ' €'
+    l.prixUnitaireTTC.toFixed(2) + ' EUR',
+    l.coefficientVetuste < 1 ? (l.coefficientVetuste * 100).toFixed(0) + ' %' : '-',
+    l.montantTTC.toFixed(2) + ' EUR'
   ]);
-  chRows.push(['', '', '', '', 'TOTAL TTC', total.toFixed(2) + ' €']);
+  chRows.push(['', '', '', '', 'TOTAL TTC', total.toFixed(2) + ' EUR']);
 
   if (typeof doc.autoTable === 'function') {
     doc.autoTable({
@@ -1253,7 +1194,7 @@ async function generateReportPDFNative() {
 
   if (y > 250) { doc.addPage(); y = 20; }
   doc.setFontSize(11);
-  doc.text('3. Réserves', 14, y);
+  doc.text('2. Reserves', 14, y);
   y += 6;
   doc.setFontSize(8);
   doc.setTextColor(71, 85, 105);
